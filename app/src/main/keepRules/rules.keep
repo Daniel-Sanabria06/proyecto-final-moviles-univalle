@@ -1,0 +1,4 @@
+# Aquí se pueden declarar reglas propias para R8, la herramienta que reduce y optimiza código.
+# Android Gradle Plugin reúne los archivos de esta carpeta al preparar la optimización.
+# Actualmente no hay reglas adicionales: este archivo solo documenta su propósito.
+# Referencia: https://d.android.com/r/tools/r8/keep-rules

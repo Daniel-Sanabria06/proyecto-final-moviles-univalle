@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Formato de reglas de copia y transferencia para Android 12 y posteriores.
+     El manifiesto lo referencia mediante dataExtractionRules. La ejecución de una copia
+     depende del sistema y su configuración; la app no hace una sincronización propia.
+     Referencia: https://developer.android.com/about/versions/12/backup-restore#xml-changes -->
+<data-extraction-rules>
+    <!-- Se mantiene la configuración predeterminada, sin excluir ni incluir rutas concretas. -->
+    <cloud-backup>
+    </cloud-backup>
+    <!-- No se definen reglas propias para device-transfer, la transferencia entre dispositivos. -->
+</data-extraction-rules>

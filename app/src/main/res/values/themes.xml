@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema de la ventana Android. NoActionBar evita una barra nativa adicional porque
+         Compose ya dibuja TopAppBar. Los colores de las pantallas se definen en Theme.kt. -->
+    <style name="Theme.MiRecetario" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

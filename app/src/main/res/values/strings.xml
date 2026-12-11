@@ -1,0 +1,4 @@
+<resources>
+    <!-- El manifiesto usa este nombre para la etiqueta de la aplicación en Android. -->
+    <string name="app_name">Mi Recetario</string>
+</resources>

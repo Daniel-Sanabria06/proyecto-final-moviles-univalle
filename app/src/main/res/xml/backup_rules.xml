@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reglas del formato de copia de seguridad anterior a Android 12.
+     El manifiesto referencia este recurso mediante fullBackupContent.
+     El contenido vacío no añade inclusiones ni exclusiones propias: se aplican las reglas
+     predeterminadas de Android. Esto es distinto de leer y escribir las tablas con Room.
+     Referencia: https://developer.android.com/guide/topics/data/autobackup -->
+<full-backup-content>
+    <!-- Aquí podrían añadirse reglas include o exclude si el proyecto las necesitara. -->
+</full-backup-content>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Permite consultar TheMealDB y descargar imágenes. Se declara aquí, pero Android
+         no pide un diálogo de autorización en tiempo de ejecución para este permiso. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Configuración general: nombre, iconos, tema y reglas de copia de seguridad.
+         Room guarda los registros locales; las copias del sistema son un mecanismo aparte.
+         supportsRtl permite adaptar la dirección del diseño a idiomas de derecha a izquierda. -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MiRecetario">
+        <!-- Esta es la única actividad. Las demás pantallas son destinos de Compose,
+             no actividades nuevas. exported permite que el lanzador de Android la abra.
+             adjustResize solicita ajustar el espacio disponible al aparecer el teclado. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MiRecetario"
+            android:windowSoftInputMode="adjustResize">
+            <!-- MAIN y LAUNCHER señalan la entrada que se abre al tocar el icono de la app. -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
